@@ -273,8 +273,8 @@ Example output format:
      TRAFFIC OBJECT DETECTION
 ====================================
 🚗 Cars detected     : 20
-🏍️ Bikes detected    : 0
-🚶 Persons detected  : 0
+🏍️ Bikes detected    : 6
+🚶 Persons detected  : 4
 ====================================
 ```
 
@@ -286,51 +286,6 @@ traffic_detected.jpg
 
 ---
 
-## 🚀 How to Run
-
-### 1. Open Google Colab
-
-Upload/open the project notebook in Google Colab.
-
-### 2. Install Dependencies
-
-```bash
-pip install ultralytics opencv-python matplotlib pyyaml
-```
-
-### 3. Prepare the Dataset
-
-Upload the road/traffic images and place them into the dataset structure:
-
-```text
-dataset/
-├── images/
-│   ├── train/
-│   └── val/
-└── labels/
-    ├── train/
-    └── val/
-```
-
-### 4. Generate Labels
-
-Run the label-generation cells in the notebook.
-
-### 5. Create `data.yaml`
-
-The project uses:
-
-```yaml
-path: /content/Tesla-Autopilot-Object-Detection/dataset
-train: images/train
-val: images/val
-
-names:
-  0: vehicle
-  1: pedestrian
-  2: traffic_light
-  3: stop_sign
-```
 
 ### 6. Train the Model
 
@@ -409,21 +364,3 @@ Tesla-Autopilot-Object-Detection/
 
 ---
 
-## ⚠️ Disclaimer
-
-This project is an **educational object-detection prototype** inspired by autonomous-driving systems. It is not an actual Tesla Autopilot system and should not be used for controlling a real vehicle or making real-world driving decisions.
-
----
-
-## 👨‍💻 Author
-
-**Kashif Usain**
-
-BSc Computer Science
-Aspiring AI Engineer
-
----
-
-## ⭐ Project Summary
-
-**Tesla Autopilot Clone – Object Detection** demonstrates how computer vision and YOLO-based deep learning can be used to identify traffic objects from road images. The project covers dataset preparation, automatic annotation, model training, validation, and final object detection with bounding boxes and object counts.
