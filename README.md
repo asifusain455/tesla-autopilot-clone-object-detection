@@ -1,5 +1,12 @@
 # 🚗 Tesla Autopilot Clone – Object Detection
 
+##  problem statement, approaches and business solution
+Problem: Identifying vehicles, pedestrians and traffic-related objects in road images.
+
+Approach: Dataset preparation, YOLO label generation, model training and object detection.
+
+Business Solution: Demonstrates computer vision capabilities relevant to traffic monitoring and autonomous-driving research.
+
 ## 📌 Project Overview
 
 The **Tesla Autopilot Clone – Object Detection** project is a computer vision project designed to detect important traffic objects from road images.
